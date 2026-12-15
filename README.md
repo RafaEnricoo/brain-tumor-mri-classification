@@ -5,6 +5,15 @@ ConvNeXt, dengan audit kebocoran data dan analisis *shortcut learning* pada data
 
 Proyek akhir mata kuliah **Pembelajaran Mesin**, Politeknik Negeri Semarang.
 
+### Penyusun: Kelompok 5
+
+| Nama | NIM |
+|---|---|
+| Muhammad Hikmal Alfaridzy B. | 4.33.24.2.13 |
+| Rajaba Hamim Maududi | 4.33.24.2.18 |
+| Muhammad Rafa Enrico | 4.33.24.2.15 |
+| Muhammad Ibrahim | 4.33.24.2.14 |
+
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)
 ![timm](https://img.shields.io/badge/timm-1.0.11-FFD21E)
