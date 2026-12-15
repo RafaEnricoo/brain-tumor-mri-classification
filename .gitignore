@@ -1,0 +1,23 @@
+# Data dan model (disimpan di Google Drive, terlalu besar untuk Git)
+*.npz
+*.npy
+*.pt
+*.pth
+*.safetensors
+data/
+outputs/
+figures/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistem
+.DS_Store
+Thumbs.db
+desktop.ini
